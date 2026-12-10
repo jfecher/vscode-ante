@@ -32,7 +32,7 @@
 			"patterns": [
 				{
 					"name": "keyword.control.ante",
-					"match": "\\b(ability|and|as|block|break|can|comptime|continue|derive|do|else|exists|export|extern|fn|for|forall|freeze|given|handler|if|imm|impl|implicit|import|in|is|loop|match|module|move|mut|not|opaque|or|owned|pure|ref|resume|return|self|shared|then|type|uniq|var|via|while|with)\\b"
+					"match": "\\b(ability|effect|once|and|as|block|break|can|comptime|continue|derive|do|else|exists|export|extern|fn|for|forall|freeze|given|handle|if|imm|impl|implicit|import|in|is|loop|match|module|move|mut|not|opaque|or|pure|ref|resume|return|self|shared|then|type|var|via|while|with)\\b"
 				}
 			]
 		},
@@ -40,7 +40,7 @@
 			"patterns": [
 				{
 					"comment": "definition/application head at line start: `add a b = ...`. Excludes keywords and requires a following argument (so value bindings like `x = 3` are not matched).",
-					"match": "^\\s*(?!(?:ability|and|as|block|break|can|comptime|continue|derive|do|else|exists|export|extern|fn|for|forall|freeze|given|handler|if|imm|impl|implicit|import|in|is|loop|match|module|move|mut|not|opaque|or|owned|pure|ref|resume|return|self|shared|then|type|uniq|var|via|while|with)\\b)([a-z_]\\w*)(?=\\s+[a-zA-Z_0-9(\\[{\"'])",
+					"match": "^\\s*(?!(?:ability|effect|once|and|as|block|break|can|comptime|continue|derive|do|else|exists|export|extern|fn|for|forall|freeze|given|handle|if|imm|impl|implicit|import|in|is|loop|match|module|move|mut|not|opaque|or|pure|ref|resume|return|self|shared|then|type|var|via|while|with)\\b)([a-z_]\\w*)(?=\\s+[a-zA-Z_0-9(\\[{\"'])",
 					"captures": {
 						"1": { "name": "entity.name.function.ante" }
 					}
