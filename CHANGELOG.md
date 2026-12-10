@@ -4,6 +4,12 @@ All notable changes to the "ante" extension will be documented in this file.
 
 This project adheres to [Keep a Changelog](http://keepachangelog.com/).
 
+## [0.3.3] - 2026-12-09
+
+### Changed
+- Added syntax highlighting for `effect`, `once`, and `handle`, and removed `handler`, `owned`, and `uniq`.
+- Extension code is now bundled with esbuild, and the package no longer ships `node_modules` or source files.
+
 ## [0.3.2] - 2026-05-27
 
 ### Changed
